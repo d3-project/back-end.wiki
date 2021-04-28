@@ -30,6 +30,7 @@
       * isProductAvailable
       * productOwnerName
       * productOwnerId
+        Category_id
 
     * Owners
       * ownerid
