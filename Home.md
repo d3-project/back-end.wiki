@@ -12,6 +12,8 @@
 1. Wish list
 1. Orders list 
 
+***
+
 * **Database**
   * list of tables
     * user table
@@ -30,10 +32,12 @@
       * isProductAvailable
       * productOwnerName
       * productOwnerId
-        Category_id
+      * category_id
 
     * Owners
       * ownerid
       * ownerName
+
+***
 
   * list of endpoints
