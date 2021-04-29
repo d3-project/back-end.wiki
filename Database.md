@@ -14,6 +14,6 @@ Schema - ecommerce
   * category_id (Integer | primary key | auto increment | Not null)
   * category_name (varchar 50)
   * category_type ( varchar 50)
-     * products
-     * orders
-     * prod_owner
+* products
+* orders
+* prod_owner
