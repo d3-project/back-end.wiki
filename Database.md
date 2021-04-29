@@ -15,5 +15,12 @@ Schema - ecommerce
   * category_name (varchar 50)
   * category_type ( varchar 50)
 * products
+  * product_id (Integer | primary key | auto increment | Not null)
+  * product_name (varchar 50)
+  * prod_avl_flg (number 1)
+  * prod_avl_count (Integer)
+  * prod_enbl_date (Date)
+  * category_id (Integer  | coming from category table)
+  * prod_owner_id (Integer | coming from product owner table) 
 * orders
 * prod_owner
