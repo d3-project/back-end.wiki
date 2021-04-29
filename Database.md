@@ -23,4 +23,10 @@ Schema - ecommerce
   * category_id (Integer  | coming from category table)
   * prod_owner_id (Integer | coming from product owner table) 
 * orders
+  * order_id (Integer | primary key | auto increment | Not null)
+  * order_type (varchar 50)
+  * product_id (Integer | coming from products)
+  * category_id (Integer | coming from category)
+  * user_id (Integer | coming from user table)
+  * order_status (varchar | 50)
 * prod_owner
