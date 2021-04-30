@@ -8,7 +8,7 @@ Schema - ecommerce
   * email_id 
   * mobile_num (BigInt 15) 
   * is_corp_usr (Number 1)
-  * lst_log_in (Date)
+  * lst_logged_in (Date)
   * usr_ctd_dt(Date)
 * category
   * category_id (Integer | primary key | auto increment | Not null)
@@ -25,8 +25,28 @@ Schema - ecommerce
 * orders
   * order_id (Integer | primary key | auto increment | Not null)
   * order_type (varchar 50)
-  * product_id (Integer | coming from products)
   * category_id (Integer | coming from category)
   * user_id (Integer | coming from user table)
   * order_status (varchar | 50)
+  * order_ctd_dt (date)
+  * lst_update_dt (date)
 * prod_owner
+  * owner_id (Integer | primary key | auto increment | Not null)
+  * owner_name (varchar 50)
+  * company_name (varchar 100)
+  * mobile_number (bigInt 15)
+  * address1 (varchar 150)
+  * address2 (varchar 100)
+  * street (varchar 50)
+  * city (varchar 50)
+  * state (varchar 50)
+  * country (varchar 50)
+  * zip (varchar 50)
+  * owner_ctd_date (date)
+  * lst_logged_in (date)
+* ordered_products
+  * product_id (Integer | comimg from products table | Unique key)
+  * product_name (varchar 50 | coming from products table)
+  * order_id (Integer | coming from order table | dublicate allowed)
+  * order_ctd_dt (date)
+  * lst_update_dt (date)
