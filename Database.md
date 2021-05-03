@@ -1,25 +1,47 @@
 Schema - ecommerce
 
 #### List of tables
-* user_details
+* user
   * user_id (Integer | primary key | auto increment | Not null)
-  * fst_name (varchar 50)
-  * lst_name (varchar 50)
-  * email_id 
-  * mobile_num (BigInt 15) 
-  * is_corp_usr (Number 1)
-  * lst_logged_in (Date)
-  * usr_ctd_dt(Date)
+  * first_name (varchar 50)
+  * last_name (varchar 50)
+  * email_id
+  * is_admin_usr (Number 1)
+  * admin_usr_type (varchar 50)
+  * last_login (Date)
+  * created_at (Date)
+  * modified_at (date)
+* user_address
+  * user_id (integer | coming from user table)
+  * mobile_no (BigInt 15) 
+  * address1 (varchar 50)
+  * address2 (varchar 50)
+  * street (varchar 50)
+  * city (varchar 50)
+  * state (varchar 50)
+  * country (varchar 50)
+  * zip (varchar 50)
+  * created_at (date)
+  * modified_at (date)
+* user_payment
+  * id (integer | primary key | auto increment | not null)\
+  * user_id (Integer | Coming from user table)
+  * payment_type (varchar 50)
+  * provider_name (varchar 50)
+  * account_no (Bigint)
+  * expiry (date)
 * category
   * category_id (Integer | primary key | auto increment | Not null)
   * category_name (varchar 50)
   * category_type ( varchar 50)
-* products
-  * product_id (Integer | primary key | auto increment | Not null)
-  * product_name (varchar 50)
+* product
+  * prod_id (Integer | primary key | auto increment | Not null)
+  * prod_name (varchar 50)
   * prod_avl_flg (number 1)
-  * prod_avl_count (Integer)
-  * prod_enbl_date (Date)
+  * prod_quantity (Integer)
+  * prod_crtd_date (Date)
+  * prod_mod_date (Date)
+  * prod_del_date (date)
   * category_id (Integer  | coming from category table)
   * prod_owner_id (Integer | coming from product owner table) 
 * orders
@@ -30,9 +52,9 @@ Schema - ecommerce
   * order_status (varchar | 50)
   * order_ctd_dt (date)
   * lst_update_dt (date)
-* prod_owner
-  * owner_id (Integer | primary key | auto increment | Not null)
-  * owner_name (varchar 50)
+* seller_details
+  * seller_id (Integer | primary key | auto increment | Not null)
+  * seller_name (varchar 50)
   * company_name (varchar 100)
   * mobile_number (bigInt 15)
   * address1 (varchar 150)
@@ -42,7 +64,7 @@ Schema - ecommerce
   * state (varchar 50)
   * country (varchar 50)
   * zip (varchar 50)
-  * owner_ctd_date (date)
+  * seller_ctd_date (date)
   * lst_logged_in (date)
 * ordered_products
   * product_id (Integer | comimg from products table | Unique key)
