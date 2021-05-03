@@ -30,20 +30,24 @@ Schema - ecommerce
   * provider_name (varchar 50)
   * account_no (Bigint)
   * expiry (date)
-* category
+* product_category
   * category_id (Integer | primary key | auto increment | Not null)
   * category_name (varchar 50)
   * category_type ( varchar 50)
+  * created_at (date)
+  * modified_at (date)
 * product
   * prod_id (Integer | primary key | auto increment | Not null)
   * prod_name (varchar 50)
-  * prod_avl_flg (number 1)
-  * prod_quantity (Integer)
-  * prod_crtd_date (Date)
-  * prod_mod_date (Date)
-  * prod_del_date (date)
+  * created_at (Date)
+  * modified_at (Date)
   * category_id (Integer  | coming from category table)
-  * prod_owner_id (Integer | coming from product owner table) 
+  * seller_id (Integer | coming from product owner table)
+* product_inventory
+  * inventory_id (Integer | primary key | auto increment | Not null)
+  * prod_quantity (integer)
+  * created_at (date)
+  * modified_at (date)
 * orders
   * order_id (Integer | primary key | auto increment | Not null)
   * order_type (varchar 50)
