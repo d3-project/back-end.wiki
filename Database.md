@@ -29,6 +29,7 @@ Schema - ecommerce
   * user_id (Integer | Coming from user table)
   * payment_type (varchar 50)
   * provider_name (varchar 50)
+  * bank_name (varchar 50)
   * account_no (Bigint)
   * expiry (date)
 * product_category
