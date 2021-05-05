@@ -83,13 +83,18 @@ Schema - ecommerce
   * status (varchar 50)
   * created_at (date)
   * modified_at (date)
-* cart_items
+* cart
   * id(Integer | primary key | auto increment | Not null)
-  * product_id (Integer | coming from product table)
   * user_id (Integer | coming from user table)
   * cart_flag (boolean)
   * wishing_flg (boolean)
   * total (decimal)
+  * created_at (date)
+  * modified_at (date)
+* cart_items
+  * id (Integer | primary key | auto increment | Not null)
+  * cart_id (Integer | coming from cart table)
+  * product_id (Integer | coming from product table)
   * created_at (date)
   * modified_at (date)
 * seller_details
