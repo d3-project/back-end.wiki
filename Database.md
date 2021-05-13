@@ -102,6 +102,7 @@ Schema - ecommerce
   * seller_id (Integer | primary key | auto increment | Not null)
   * seller_name (varchar 50)
   * company_name (varchar 100)
+  * seller_profile (varchar 80)
   * mobile_number (bigInt 15)
   * address1 (varchar 150)
   * address2 (varchar 100)
